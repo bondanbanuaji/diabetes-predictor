@@ -108,8 +108,7 @@ The Categorical Naive Bayes model was trained and validated on the provided data
 
 ## Author
 
-Bondan Banuuaji (231351030)
-Informatika Pagi B
+Boba
 
 ## License
 
